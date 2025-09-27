@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #000000;
+  }
+  
+  .calculadora {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(87, 87, 87, 0.2);
+    width: 300px;
+  }
+  
+  .tela {
+    background: #058a00;
+    color: #ffffff;
+    font-size: 2em;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    height: 50px;
+    overflow:auto;
+    white-space: nowrap;
+    
+  }
+  
+  
+  .botoes,.igual, .zero {
+    font-size: 1.5em;
+    padding: 15px;
+    margin: 5px;
+    width: 60px;
+    background: #777777;
+    border: none;
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+
+  }
+  .igual {
+    height: 130px;
+  }
+  /* Ajuste para o botão "0" ocupar 2 colunas */
+  .zero {
+    width: 130px;
+    
+  }
+  
+  button:hover {
+    background: #000000;
+    color:white;
+  }
+  
+  .botoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  

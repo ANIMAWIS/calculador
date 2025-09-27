@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="charp.css">
+</head>
+<body>
+  <div class="calculadora">
+    <h1 >Burrometro</h1>
+    <h2>v2</h2>
+    <div id="tela" class="tela"></div>
+    
+    <div class="botoes2">
+        <table>
+            <tr>
+                <td><button class="botoes" onclick="limpar()">C</button></td><!--limpar a tela-->
+                <td><button class="botoes" onclick="removerValor()"><</button></td><!--remove um valor da tela-->
+                <td><button class="botoes" onclick="adicionarValor('/')">/</button></td>
+                <td><button class="botoes" onclick="adicionarValor('*')">*</button></td>
+            </tr>
+            <tr>
+                <td><button class="botoes" onclick="adicionarValor('7')">7</button></td>
+                <td><button class="botoes" onclick="adicionarValor('8')">8</button></td>
+                <td><button class="botoes" onclick="adicionarValor('9')">9</button></td>
+                <td><button class="botoes" onclick="adicionarValor('-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button class="botoes" onclick="adicionarValor('4')">4</button></td>
+                <td><button class="botoes" onclick="adicionarValor('5')">5</button></td>
+                <td><button class="botoes" onclick="adicionarValor('6')">6</button></td>
+                <td><button class="botoes" onclick="adicionarValor('+')">+</button></td>
+            </tr>
+            <tr>
+                <td><button class="botoes" onclick="adicionarValor('1')">1</button></td>
+                <td><button class="botoes" onclick="adicionarValor('2')">2</button></td>
+                <td><button class="botoes" onclick="adicionarValor('3')">3</button></td>
+    
+                <td rowspan="2"><button class="igual" onclick="calcular()">=</button></td> <!-- Botão de igual -->
+            </tr>
+    
+            <tr>
+                <td colspan="2"><button class="zero"  onclick="adicionarValor('0')">
+                    0
+                </button></td> <!-- Botão 0 -->
+                <td><button class="botoes" onclick="adicionarValor('.')">.</button></td> <!-- Botão ponto -->
+            </tr>
+      <!--<button onclick="limpar()">C</button>
+      <button onclick="limpar1()"><</button>
+      <button onclick="adicionarValor('/')">/</button>
+      <button onclick="adicionarValor('*')">*</button>
+
+      <button onclick="adicionarValor('7')">7</button>
+      <button onclick="adicionarValor('8')">8</button>
+      <button onclick="adicionarValor('9')">9</button>
+      <button onclick="adicionarValor('-')">-</button>
+      
+      <button onclick="adicionarValor('4')">4</button>
+      <button onclick="adicionarValor('5')">5</button>
+      <button onclick="adicionarValor('6')">6</button>
+      <button onclick="adicionarValor('+')">+</button>
+      
+      <button onclick="adicionarValor('1')">1</button>
+      <button onclick="adicionarValor('2')">2</button>
+      <button onclick="adicionarValor('3')">3</button>
+
+   <td rowspan="2">   
+      <button onclick="calcular()">=</button>
+    
+    <td colspan="2">
+      <button onclick="adicionarValor('0')">0</button> 
+    </td>
+    <button onclick="adicionarValor('.')">.</button>
+</tr>-->
+    
+</table>
+    </div>
+
+  </div>
+  <script src="charp.js"></script>
+</body>
+</html>
